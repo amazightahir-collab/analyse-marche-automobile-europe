@@ -1,0 +1,393 @@
+Pays,Annee,Motorisation,Immatriculations,Avec reservoir
+Belgique,2019,"Autres (GPL, GNV…)",3152.0,Oui
+Belgique,2019,Diesel,173704.0,Oui
+Belgique,2019,Essence,336731.0,Oui
+Belgique,2019,Hybride non rechargeable,35010.0,Oui
+Belgique,2019,Hybride rechargeable,0.0,Oui
+Belgique,2019,Hydrogène,4.0,Non
+Belgique,2019,Électrique,8892.0,Non
+Belgique,2020,"Autres (GPL, GNV…)",2800.0,Oui
+Belgique,2020,Diesel,137015.0,Oui
+Belgique,2020,Essence,211646.0,Oui
+Belgique,2020,Hybride non rechargeable,71457.0,Oui
+Belgique,2020,Hybride rechargeable,0.0,Oui
+Belgique,2020,Hydrogène,2.0,Non
+Belgique,2020,Électrique,15044.0,Non
+Belgique,2021,"Autres (GPL, GNV…)",914.0,Oui
+Belgique,2021,Diesel,82566.0,Oui
+Belgique,2021,Essence,169019.0,Oui
+Belgique,2021,Hybride non rechargeable,115317.0,Oui
+Belgique,2021,Hybride rechargeable,0.0,Oui
+Belgique,2021,Hydrogène,1.0,Non
+Belgique,2021,Électrique,22774.0,Non
+Belgique,2022,"Autres (GPL, GNV…)",402.0,Oui
+Belgique,2022,Diesel,54759.0,Oui
+Belgique,2022,Essence,145998.0,Oui
+Belgique,2022,Hybride non rechargeable,73915.0,Oui
+Belgique,2022,Hybride rechargeable,59269.0,Oui
+Belgique,2022,Hydrogène,2.0,Non
+Belgique,2022,Électrique,37760.0,Non
+Belgique,2023,"Autres (GPL, GNV…)",92.0,Oui
+Belgique,2023,Diesel,39275.0,Oui
+Belgique,2023,Essence,155993.0,Oui
+Belgique,2023,Hybride non rechargeable,92020.0,Oui
+Belgique,2023,Hybride rechargeable,100308.0,Oui
+Belgique,2023,Hydrogène,1.0,Non
+Belgique,2023,Électrique,93482.0,Non
+Belgique,2024,"Autres (GPL, GNV…)",12.0,Oui
+Belgique,2024,Diesel,23547.0,Oui
+Belgique,2024,Essence,128583.0,Oui
+Belgique,2024,Hybride non rechargeable,105706.0,Oui
+Belgique,2024,Hybride rechargeable,67034.0,Oui
+Belgique,2024,Hydrogène,4.0,Non
+Belgique,2024,Électrique,127915.0,Non
+Belgique,2025,"Autres (GPL, GNV…)",3174.0,Oui
+Belgique,2025,Diesel,14481.0,Oui
+Belgique,2025,Essence,96912.0,Oui
+Belgique,2025,Hybride non rechargeable,125285.0,Oui
+Belgique,2025,Hybride rechargeable,38184.0,Oui
+Belgique,2025,Hydrogène,2.0,Non
+Belgique,2025,Électrique,144003.0,Non
+Allemagne,2019,"Autres (GPL, GNV…)",14996.0,Oui
+Allemagne,2019,Diesel,1152733.0,Oui
+Allemagne,2019,Essence,2136891.0,Oui
+Allemagne,2019,Hybride non rechargeable,193901.0,Oui
+Allemagne,2019,Hybride rechargeable,45246.0,Oui
+Allemagne,2019,Hydrogène,210.0,Non
+Allemagne,2019,Électrique,63281.0,Non
+Allemagne,2020,"Autres (GPL, GNV…)",13797.0,Oui
+Allemagne,2020,Diesel,819896.0,Oui
+Allemagne,2020,Essence,1361723.0,Oui
+Allemagne,2020,Hybride non rechargeable,327394.0,Oui
+Allemagne,2020,Hybride rechargeable,200394.0,Oui
+Allemagne,2020,Hydrogène,311.0,Non
+Allemagne,2020,Électrique,194163.0,Non
+Allemagne,2021,"Autres (GPL, GNV…)",14102.0,Oui
+Allemagne,2021,Diesel,524446.0,Oui
+Allemagne,2021,Essence,972588.0,Oui
+Allemagne,2021,Hybride non rechargeable,429132.0,Oui
+Allemagne,2021,Hybride rechargeable,325437.0,Oui
+Allemagne,2021,Hydrogène,466.0,Non
+Allemagne,2021,Électrique,355961.0,Non
+Allemagne,2022,"Autres (GPL, GNV…)",16926.0,Oui
+Allemagne,2022,Diesel,472274.0,Oui
+Allemagne,2022,Essence,863445.0,Oui
+Allemagne,2022,Hybride non rechargeable,465225.0,Oui
+Allemagne,2022,Hybride rechargeable,362092.0,Oui
+Allemagne,2022,Hydrogène,836.0,Non
+Allemagne,2022,Électrique,470559.0,Non
+Allemagne,2023,"Autres (GPL, GNV…)",14584.0,Oui
+Allemagne,2023,Diesel,486581.0,Oui
+Allemagne,2023,Essence,978660.0,Oui
+Allemagne,2023,Hybride non rechargeable,664575.0,Oui
+Allemagne,2023,Hybride rechargeable,175723.0,Oui
+Allemagne,2023,Hydrogène,267.0,Non
+Allemagne,2023,Électrique,524219.0,Non
+Allemagne,2024,"Autres (GPL, GNV…)",13945.0,Oui
+Allemagne,2024,Diesel,483261.0,Oui
+Allemagne,2024,Essence,991948.0,Oui
+Allemagne,2024,Hybride non rechargeable,755486.0,Oui
+Allemagne,2024,Hybride rechargeable,191903.0,Oui
+Allemagne,2024,Hydrogène,179.0,Non
+Allemagne,2024,Électrique,380609.0,Non
+Allemagne,2025,"Autres (GPL, GNV…)",12240.0,Oui
+Allemagne,2025,Diesel,395022.0,Oui
+Allemagne,2025,Essence,777641.0,Oui
+Allemagne,2025,Hybride non rechargeable,816099.0,Oui
+Allemagne,2025,Hybride rechargeable,311392.0,Oui
+Allemagne,2025,Hydrogène,55.0,Non
+Allemagne,2025,Électrique,545142.0,Non
+Espagne,2019,"Autres (GPL, GNV…)",8201.0,Oui
+Espagne,2019,Diesel,440448.0,Oui
+Espagne,2019,Essence,776373.0,Oui
+Espagne,2019,Hybride non rechargeable,107548.0,Oui
+Espagne,2019,Hybride rechargeable,5588.0,Oui
+Espagne,2019,Hydrogène,1.0,Non
+Espagne,2019,Électrique,10415.0,Non
+Espagne,2020,"Autres (GPL, GNV…)",4264.0,Oui
+Espagne,2020,Diesel,305013.0,Oui
+Espagne,2020,Essence,427645.0,Oui
+Espagne,2020,Hybride non rechargeable,138703.0,Oui
+Espagne,2020,Hybride rechargeable,22602.0,Oui
+Espagne,2020,Hydrogène,7.0,Non
+Espagne,2020,Électrique,18217.0,Non
+Espagne,2021,"Autres (GPL, GNV…)",1456.0,Oui
+Espagne,2021,Diesel,224708.0,Oui
+Espagne,2021,Essence,390081.0,Oui
+Espagne,2021,Hybride non rechargeable,220855.0,Oui
+Espagne,2021,Hybride rechargeable,43096.0,Oui
+Espagne,2021,Hydrogène,9.0,Non
+Espagne,2021,Électrique,24400.0,Non
+Espagne,2022,"Autres (GPL, GNV…)",687.0,Oui
+Espagne,2022,Diesel,170932.0,Oui
+Espagne,2022,Essence,344341.0,Oui
+Espagne,2022,Hybride non rechargeable,240539.0,Oui
+Espagne,2022,Hybride rechargeable,48077.0,Oui
+Espagne,2022,Hydrogène,4.0,Non
+Espagne,2022,Électrique,31737.0,Non
+Espagne,2023,"Autres (GPL, GNV…)",607.0,Oui
+Espagne,2023,Diesel,143811.0,Oui
+Espagne,2023,Essence,390295.0,Oui
+Espagne,2023,Hybride non rechargeable,304115.0,Oui
+Espagne,2023,Hybride rechargeable,62780.0,Oui
+Espagne,2023,Hydrogène,8.0,Non
+Espagne,2023,Électrique,55388.0,Non
+Espagne,2024,"Autres (GPL, GNV…)",722.0,Oui
+Espagne,2024,Diesel,137867.0,Oui
+Espagne,2024,Essence,383652.0,Oui
+Espagne,2024,Hybride non rechargeable,392259.0,Oui
+Espagne,2024,Hybride rechargeable,59459.0,Oui
+Espagne,2024,Hydrogène,7.0,Non
+Espagne,2024,Électrique,59383.0,Non
+Espagne,2025,"Autres (GPL, GNV…)",60145.0,Oui
+Espagne,2025,Diesel,109024.0,Oui
+Espagne,2025,Essence,322225.0,Oui
+Espagne,2025,Hybride non rechargeable,483225.0,Oui
+Espagne,2025,Hybride rechargeable,127144.0,Oui
+Espagne,2025,Hydrogène,1.0,Non
+Espagne,2025,Électrique,105074.0,Non
+France,2019,"Autres (GPL, GNV…)",234.0,Oui
+France,2019,Diesel,761198.0,Oui
+France,2019,Essence,1322937.0,Oui
+France,2019,Hybride non rechargeable,109385.0,Oui
+France,2019,Hybride rechargeable,18789.0,Oui
+France,2019,Hydrogène,63.0,Non
+France,2019,Électrique,43564.0,Non
+France,2020,"Autres (GPL, GNV…)",322.0,Oui
+France,2020,Diesel,513168.0,Oui
+France,2020,Essence,802718.0,Oui
+France,2020,Hybride non rechargeable,173316.0,Oui
+France,2020,Hybride rechargeable,74961.0,Oui
+France,2020,Hydrogène,211.0,Non
+France,2020,Électrique,112499.0,Non
+France,2021,"Autres (GPL, GNV…)",171.0,Oui
+France,2021,Diesel,354949.0,Oui
+France,2021,Essence,700919.0,Oui
+France,2021,Hybride non rechargeable,299476.0,Oui
+France,2021,Hybride rechargeable,141242.0,Oui
+France,2021,Hydrogène,61.0,Non
+France,2021,Électrique,165566.0,Non
+France,2022,"Autres (GPL, GNV…)",110.0,Oui
+France,2022,Diesel,241783.0,Oui
+France,2022,Essence,611179.0,Oui
+France,2022,Hybride non rechargeable,342237.0,Oui
+France,2022,Hybride rechargeable,127436.0,Oui
+France,2022,Hydrogène,193.0,Non
+France,2022,Électrique,207171.0,Non
+France,2023,"Autres (GPL, GNV…)",102.0,Oui
+France,2023,Diesel,196837.0,Oui
+France,2023,Essence,672770.0,Oui
+France,2023,Hybride non rechargeable,442104.0,Oui
+France,2023,Hybride rechargeable,162836.0,Oui
+France,2023,Hydrogène,306.0,Non
+France,2023,Électrique,303590.0,Non
+France,2024,"Autres (GPL, GNV…)",83.0,Oui
+France,2024,Diesel,152223.0,Oui
+France,2024,Essence,530232.0,Oui
+France,2024,Hybride non rechargeable,599722.0,Oui
+France,2024,Hybride rechargeable,147094.0,Oui
+France,2024,Hydrogène,531.0,Non
+France,2024,Électrique,295053.0,Non
+France,2025,"Autres (GPL, GNV…)",56824.0,Oui
+France,2025,Diesel,123698.0,Oui
+France,2025,Essence,378939.0,Oui
+France,2025,Hybride non rechargeable,740252.0,Oui
+France,2025,Hybride rechargeable,110098.0,Oui
+France,2025,Hydrogène,312.0,Non
+France,2025,Électrique,340215.0,Non
+Italie,2019,"Autres (GPL, GNV…)",175255.0,Oui
+Italie,2019,Diesel,779857.0,Oui
+Italie,2019,Essence,889685.0,Oui
+Italie,2019,Hybride non rechargeable,0.0,Oui
+Italie,2019,Hybride rechargeable,0.0,Oui
+Italie,2019,Hydrogène,17.0,Non
+Italie,2019,Électrique,10612.0,Non
+Italie,2020,"Autres (GPL, GNV…)",127444.0,Oui
+Italie,2020,Diesel,485245.0,Oui
+Italie,2020,Essence,585470.0,Oui
+Italie,2020,Hybride non rechargeable,0.0,Oui
+Italie,2020,Hybride rechargeable,0.0,Oui
+Italie,2020,Hydrogène,7.0,Non
+Italie,2020,Électrique,30930.0,Non
+Italie,2021,"Autres (GPL, GNV…)",139785.0,Oui
+Italie,2021,Diesel,343952.0,Oui
+Italie,2021,Essence,481746.0,Oui
+Italie,2021,Hybride non rechargeable,414373.0,Oui
+Italie,2021,Hybride rechargeable,69834.0,Oui
+Italie,2021,Hydrogène,10.0,Non
+Italie,2021,Électrique,69178.0,Non
+Italie,2022,"Autres (GPL, GNV…)",129155.0,Oui
+Italie,2022,Diesel,261466.0,Oui
+Italie,2022,Essence,376485.0,Oui
+Italie,2022,Hybride non rechargeable,454981.0,Oui
+Italie,2022,Hybride rechargeable,64632.0,Oui
+Italie,2022,Hydrogène,11.0,Non
+Italie,2022,Électrique,48960.0,Non
+Italie,2023,"Autres (GPL, GNV…)",143564.0,Oui
+Italie,2023,Diesel,275753.0,Oui
+Italie,2023,Essence,456263.0,Oui
+Italie,2023,Hybride non rechargeable,570766.0,Oui
+Italie,2023,Hybride rechargeable,69008.0,Oui
+Italie,2023,Hydrogène,2.0,Non
+Italie,2023,Électrique,65800.0,Non
+Italie,2024,"Autres (GPL, GNV…)",147926.0,Oui
+Italie,2024,Diesel,221402.0,Oui
+Italie,2024,Essence,468763.0,Oui
+Italie,2024,Hybride non rechargeable,635606.0,Oui
+Italie,2024,Hybride rechargeable,51784.0,Oui
+Italie,2024,Hydrogène,1.0,Non
+Italie,2024,Électrique,66606.0,Non
+Italie,2025,"Autres (GPL, GNV…)",143125.0,Oui
+Italie,2025,Diesel,151203.0,Oui
+Italie,2025,Essence,380197.0,Oui
+Italie,2025,Hybride non rechargeable,682726.0,Oui
+Italie,2025,Hybride rechargeable,98340.0,Oui
+Italie,2025,Hydrogène,1.0,Non
+Italie,2025,Électrique,94862.0,Non
+Pays-Bas,2019,"Autres (GPL, GNV…)",815.0,Oui
+Pays-Bas,2019,Diesel,32685.0,Oui
+Pays-Bas,2019,Essence,316274.0,Oui
+Pays-Bas,2019,Hybride non rechargeable,33741.0,Oui
+Pays-Bas,2019,Hybride rechargeable,0.0,Oui
+Pays-Bas,2019,Hydrogène,156.0,Non
+Pays-Bas,2019,Électrique,61547.0,Non
+Pays-Bas,2020,"Autres (GPL, GNV…)",1981.0,Oui
+Pays-Bas,2020,Diesel,12963.0,Oui
+Pays-Bas,2020,Essence,205008.0,Oui
+Pays-Bas,2020,Hybride non rechargeable,62474.0,Oui
+Pays-Bas,2020,Hybride rechargeable,0.0,Oui
+Pays-Bas,2020,Hydrogène,147.0,Non
+Pays-Bas,2020,Électrique,72859.0,Non
+Pays-Bas,2021,"Autres (GPL, GNV…)",2268.0,Oui
+Pays-Bas,2021,Diesel,6920.0,Oui
+Pays-Bas,2021,Essence,146821.0,Oui
+Pays-Bas,2021,Hybride non rechargeable,71538.0,Oui
+Pays-Bas,2021,Hybride rechargeable,30991.0,Oui
+Pays-Bas,2021,Hydrogène,122.0,Non
+Pays-Bas,2021,Électrique,63658.0,Non
+Pays-Bas,2022,"Autres (GPL, GNV…)",2302.0,Oui
+Pays-Bas,2022,Diesel,4638.0,Oui
+Pays-Bas,2022,Essence,119401.0,Oui
+Pays-Bas,2022,Hybride non rechargeable,77648.0,Oui
+Pays-Bas,2022,Hybride rechargeable,34742.0,Oui
+Pays-Bas,2022,Hydrogène,89.0,Non
+Pays-Bas,2022,Électrique,73250.0,Non
+Pays-Bas,2023,"Autres (GPL, GNV…)",2368.0,Oui
+Pays-Bas,2023,Diesel,3966.0,Oui
+Pays-Bas,2023,Essence,112216.0,Oui
+Pays-Bas,2023,Hybride non rechargeable,89982.0,Oui
+Pays-Bas,2023,Hybride rechargeable,47096.0,Oui
+Pays-Bas,2023,Hydrogène,39.0,Non
+Pays-Bas,2023,Électrique,113968.0,Non
+Pays-Bas,2024,"Autres (GPL, GNV…)",2189.0,Oui
+Pays-Bas,2024,Diesel,3765.0,Oui
+Pays-Bas,2024,Essence,83235.0,Oui
+Pays-Bas,2024,Hybride non rechargeable,160107.0,Oui
+Pays-Bas,2024,Hybride rechargeable,0.0,Oui
+Pays-Bas,2024,Hydrogène,0.0,Non
+Pays-Bas,2024,Électrique,132167.0,Non
+Pays-Bas,2025,"Autres (GPL, GNV…)",1366.0,Oui
+Pays-Bas,2025,Diesel,3993.0,Oui
+Pays-Bas,2025,Essence,50717.0,Oui
+Pays-Bas,2025,Hybride non rechargeable,175539.0,Oui
+Pays-Bas,2025,Hybride rechargeable,0.0,Oui
+Pays-Bas,2025,Hydrogène,1.0,Non
+Pays-Bas,2025,Électrique,155962.0,Non
+Pologne,2019,"Autres (GPL, GNV…)",8500.0,Oui
+Pologne,2019,Diesel,115838.0,Oui
+Pologne,2019,Essence,407613.0,Oui
+Pologne,2019,Hybride non rechargeable,20951.0,Oui
+Pologne,2019,Hybride rechargeable,1236.0,Oui
+Pologne,2019,Hydrogène,0.0,Non
+Pologne,2019,Électrique,1464.0,Non
+Pologne,2020,"Autres (GPL, GNV…)",9331.0,Oui
+Pologne,2020,Diesel,85610.0,Oui
+Pologne,2020,Essence,292487.0,Oui
+Pologne,2020,Hybride non rechargeable,36788.0,Oui
+Pologne,2020,Hybride rechargeable,4499.0,Oui
+Pologne,2020,Hydrogène,0.0,Non
+Pologne,2020,Électrique,3679.0,Non
+Pologne,2021,"Autres (GPL, GNV…)",13505.0,Oui
+Pologne,2021,Diesel,71053.0,Oui
+Pologne,2021,Essence,291872.0,Oui
+Pologne,2021,Hybride non rechargeable,58097.0,Oui
+Pologne,2021,Hybride rechargeable,9138.0,Oui
+Pologne,2021,Hydrogène,74.0,Non
+Pologne,2021,Électrique,7092.0,Non
+Pologne,2022,"Autres (GPL, GNV…)",12200.0,Oui
+Pologne,2022,Diesel,59875.0,Oui
+Pologne,2022,Essence,262875.0,Oui
+Pologne,2022,Hybride non rechargeable,65617.0,Oui
+Pologne,2022,Hybride rechargeable,9664.0,Oui
+Pologne,2022,Hydrogène,41.0,Non
+Pologne,2022,Électrique,11293.0,Non
+Pologne,2023,"Autres (GPL, GNV…)",12513.0,Oui
+Pologne,2023,Diesel,63610.0,Oui
+Pologne,2023,Essence,277876.0,Oui
+Pologne,2023,Hybride non rechargeable,92847.0,Oui
+Pologne,2023,Hybride rechargeable,13251.0,Oui
+Pologne,2023,Hydrogène,83.0,Non
+Pologne,2023,Électrique,17078.0,Non
+Pologne,2024,"Autres (GPL, GNV…)",16550.0,Oui
+Pologne,2024,Diesel,72510.0,Oui
+Pologne,2024,Essence,312024.0,Oui
+Pologne,2024,Hybride non rechargeable,121598.0,Oui
+Pologne,2024,Hybride rechargeable,14990.0,Oui
+Pologne,2024,Hydrogène,12.0,Non
+Pologne,2024,Électrique,16564.0,Non
+Pologne,2025,"Autres (GPL, GNV…)",20156.0,Oui
+Pologne,2025,Diesel,70695.0,Oui
+Pologne,2025,Essence,303686.0,Oui
+Pologne,2025,Hybride non rechargeable,128594.0,Oui
+Pologne,2025,Hybride rechargeable,33941.0,Oui
+Pologne,2025,Hydrogène,121.0,Non
+Pologne,2025,Électrique,43311.0,Non
+Suède,2019,"Autres (GPL, GNV…)",5725.0,Oui
+Suède,2019,Diesel,117760.0,Oui
+Suède,2019,Essence,169199.0,Oui
+Suède,2019,Hybride non rechargeable,28145.0,Oui
+Suède,2019,Hybride rechargeable,24905.0,Oui
+Suède,2019,Hydrogène,2.0,Non
+Suède,2019,Électrique,15795.0,Non
+Suède,2020,"Autres (GPL, GNV…)",3278.0,Oui
+Suède,2020,Diesel,54132.0,Oui
+Suède,2020,Essence,94448.0,Oui
+Suède,2020,Hybride non rechargeable,47742.0,Oui
+Suède,2020,Hybride rechargeable,65924.0,Oui
+Suède,2020,Hydrogène,5.0,Non
+Suède,2020,Électrique,27981.0,Non
+Suède,2021,"Autres (GPL, GNV…)",2756.0,Oui
+Suède,2021,Diesel,27184.0,Oui
+Suède,2021,Essence,68405.0,Oui
+Suède,2021,Hybride non rechargeable,70074.0,Oui
+Suède,2021,Hybride rechargeable,77827.0,Oui
+Suède,2021,Hydrogène,16.0,Non
+Suède,2021,Électrique,57590.0,Non
+Suède,2022,"Autres (GPL, GNV…)",4563.0,Oui
+Suède,2022,Diesel,18379.0,Oui
+Suède,2022,Essence,46962.0,Oui
+Suède,2022,Hybride non rechargeable,57947.0,Oui
+Suède,2022,Hybride rechargeable,66531.0,Oui
+Suède,2022,Hydrogène,2.0,Non
+Suède,2022,Électrique,95371.0,Non
+Suède,2023,"Autres (GPL, GNV…)",6195.0,Oui
+Suède,2023,Diesel,24115.0,Oui
+Suède,2023,Essence,60582.0,Oui
+Suède,2023,Hybride non rechargeable,26466.0,Oui
+Suède,2023,Hybride rechargeable,61069.0,Oui
+Suède,2023,Hydrogène,2.0,Non
+Suède,2023,Électrique,112321.0,Non
+Suède,2024,"Autres (GPL, GNV…)",5064.0,Oui
+Suède,2024,Diesel,19917.0,Oui
+Suède,2024,Essence,62677.0,Oui
+Suède,2024,Hybride non rechargeable,25414.0,Oui
+Suède,2024,Hybride rechargeable,63107.0,Oui
+Suède,2024,Hydrogène,7.0,Non
+Suède,2024,Électrique,94546.0,Non
+Suède,2025,"Autres (GPL, GNV…)",1902.0,Oui
+Suède,2025,Diesel,18259.0,Oui
+Suède,2025,Essence,58312.0,Oui
+Suède,2025,Hybride non rechargeable,23337.0,Oui
+Suède,2025,Hybride rechargeable,72900.0,Oui
+Suède,2025,Hydrogène,3.0,Non
+Suède,2025,Électrique,99981.0,Non
